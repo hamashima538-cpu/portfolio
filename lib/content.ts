@@ -21,7 +21,7 @@ export const hero = {
     "難しいことは抜きにして、『まずは形にする』ところからお手伝いします。\n個人事業主や小さなチーム向けに、WebサイトとAI活用の第一歩を一緒に作っていきます。",
   ctaPrimary: "XのDMで相談する",
   /** ご自身の X プロフィールURLに差し替え（DMはプロフィールから送ってもらう想定） */
-  ctaPrimaryUrl: "https://x.com/your_handle",
+  ctaPrimaryUrl: "https://x.com/HamashimaH23535",
   ctaSecondary: "サービスを見る",
 };
 
@@ -137,7 +137,7 @@ export const contact = {
   social: [
     {
       label: "X（Twitter）",
-      href: "https://x.com/your_handle",
+      href: "https://x.com/HamashimaH23535",
       description: "DMでご相談ください",
       primary: true,
     },
