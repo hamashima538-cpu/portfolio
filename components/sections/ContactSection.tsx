@@ -12,7 +12,7 @@ export function ContactSection() {
       <FadeIn>
         <SectionTitle
           eyebrow="CONTACT"
-          title="お問い合わせ / SNS"
+          title={contact.sectionTitle}
           description={contact.dmLead}
         />
       </FadeIn>

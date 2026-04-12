@@ -138,8 +138,12 @@ export const profile = {
 };
 
 export const contact = {
-  dmLead:
+  sectionTitle: "お仕事のご相談について",
+  dmLead: [
+    "LP制作・修正・ノーコードツール（UTAGE / STUDIO）を活用したページ構築など対応可能です。",
+    "お気軽にご相談ください。",
     "案件のご相談・見積の雰囲気聞き・「こんなことできますか？」など、お気軽に X（Twitter）の DM からご連絡ください。返信にお時間をいただく場合があります。",
+  ] as const,
   social: [
     {
       label: "X（Twitter）",

@@ -5,8 +5,15 @@ export function SectionTitle({
 }: {
   eyebrow?: string;
   title: string;
-  description?: string;
+  description?: string | readonly string[];
 }) {
+  const paragraphs =
+    description == null
+      ? null
+      : Array.isArray(description)
+        ? description
+        : [description];
+
   return (
     <div className="mx-auto mb-14 max-w-3xl text-center md:mb-16">
       {eyebrow && (
@@ -17,10 +24,12 @@ export function SectionTitle({
       <h2 className="text-3xl font-bold tracking-tight text-white md:text-4xl lg:text-[2.25rem]">
         {title}
       </h2>
-      {description && (
-        <p className="mt-5 text-base leading-relaxed text-slate-400 md:text-lg">
-          {description}
-        </p>
+      {paragraphs && paragraphs.length > 0 && (
+        <div className="mt-5 space-y-4 text-base leading-relaxed text-slate-400 md:text-lg">
+          {paragraphs.map((p) => (
+            <p key={p}>{p}</p>
+          ))}
+        </div>
       )}
     </div>
   );
