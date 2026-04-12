@@ -32,6 +32,12 @@ export type ServiceItem = {
   icon: LucideIcon;
 };
 
+/** サービスセクション先頭に表示するリード文 */
+export const servicesLead = [
+  "LP制作やサービスページ構築を中心に、実装・レイアウト調整・導線設計を意識した制作が可能です。",
+  "既存LPの修正やテンプレートを活用した制作など、スピード感を持った対応を得意としています。",
+] as const;
+
 export const services: ServiceItem[] = [
   {
     title: "Webサイト / ポートフォリオ制作",

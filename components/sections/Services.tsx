@@ -1,7 +1,7 @@
 import { FadeIn } from "@/components/ui/FadeIn";
 import { GlassCard } from "@/components/ui/GlassCard";
 import { SectionTitle } from "@/components/ui/SectionTitle";
-import { services } from "@/lib/content";
+import { services, servicesLead } from "@/lib/content";
 
 export function Services() {
   return (
@@ -15,6 +15,13 @@ export function Services() {
           title="提供できること"
           description="いま対応できる範囲と、これから広げていく方向性です。ご相談は DM でお気軽にどうぞ。"
         />
+      </FadeIn>
+      <FadeIn delay={0.06}>
+        <div className="mx-auto mb-14 max-w-3xl space-y-4 text-base leading-relaxed text-slate-300 md:text-lg">
+          {servicesLead.map((paragraph) => (
+            <p key={paragraph}>{paragraph}</p>
+          ))}
+        </div>
       </FadeIn>
       <div className="mx-auto grid max-w-6xl gap-8 md:grid-cols-3">
         {services.map((s, i) => {
