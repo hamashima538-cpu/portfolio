@@ -11,13 +11,13 @@ const notoSansJp = Noto_Sans_JP({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://portfolio-chi-virid-74.vercel.app"),
-  title: "AI Business Lab | Web制作・学習中のフリーランス",
+  title: "AI Business Lab | Web制作・フリーランス",
   description:
     "Next.js / Tailwind でポートフォリオ・LP 制作。小規模案件から。AI×Web は準備中。案件相談は X（Twitter）の DM から。",
   openGraph: {
     title: "Portfolio | Web制作・フリーランス",
     description:
-      "モダンなWeb制作と学習中のスキルで小さく始めるサポート。ご相談は X の DM から。",
+      "モダンなWeb制作で小さく始めるサポート。ご相談は X の DM から。",
     locale: "ja_JP",
     images: [
       {
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Portfolio | Web制作・フリーランス",
     description:
-      "モダンなWeb制作と学習中のスキルで小さく始めるサポート。ご相談は X の DM から。",
+      "モダンなWeb制作で小さく始めるサポート。ご相談は X の DM から。",
     images: ["/og-recruiter.png"],
   },
 };

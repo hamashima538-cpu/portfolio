@@ -2,7 +2,7 @@ import { FadeIn } from "@/components/ui/FadeIn";
 import { GlassCard } from "@/components/ui/GlassCard";
 import { SectionTitle } from "@/components/ui/SectionTitle";
 import { profile } from "@/lib/content";
-import { User, GraduationCap } from "lucide-react";
+import { User } from "lucide-react";
 
 export function ProfileSection() {
   return (
@@ -42,23 +42,7 @@ export function ProfileSection() {
           </FadeIn>
           <FadeIn delay={0.14}>
             <GlassCard className="border-white/[0.08]">
-              <div className="mb-3 flex items-center gap-2 text-accent-soft">
-                <GraduationCap className="h-5 w-5" aria-hidden />
-                <h3 className="text-lg font-bold text-white">学習中の分野</h3>
-              </div>
-              <ul className="space-y-2 text-sm text-slate-400">
-                {profile.learningAreas.map((a) => (
-                  <li key={a} className="flex gap-2">
-                    <span className="text-accent">▸</span>
-                    {a}
-                  </li>
-                ))}
-              </ul>
-            </GlassCard>
-          </FadeIn>
-          <FadeIn delay={0.18}>
-            <GlassCard className="border-white/[0.08]">
-              <h3 className="text-lg font-bold text-white">活かせるスキル（習得レベル）</h3>
+              <h3 className="text-lg font-bold text-white">活かせるスキル</h3>
               <div className="mt-4 flex flex-wrap gap-2">
                 {profile.skills.map((skill) => (
                   <span
@@ -71,7 +55,7 @@ export function ProfileSection() {
               </div>
             </GlassCard>
           </FadeIn>
-          <FadeIn delay={0.22}>
+          <FadeIn delay={0.18}>
             <GlassCard className="border border-accent/20 bg-accent/[0.06]">
               <h3 className="text-lg font-bold text-white">スタンス・想い</h3>
               <p className="mt-4 text-sm leading-relaxed text-slate-300 md:text-base">
